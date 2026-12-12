@@ -1,0 +1,30 @@
+Narutimate Accel 2.28 (NA2.28)
+Copyright (c) 2026 NA2.28 Authors. All rights reserved.
+
+This software — including the NA2.28 application, release patches, mod code,
+custom assets, documentation, and accompanying files — is proprietary and all
+rights are reserved by its authors.
+
+You may download and run NA2.28 for personal, non-commercial play with your
+own legally obtained copy of Naruto Shippuuden: Narutimate Accel 2 (SLPS-25837)
+and PlayStation 2 BIOS. NA2.28 does not include game files or BIOS files.
+
+Without prior written permission from the authors, you may not:
+- Copy, redistribute, mirror, or repackage the application, patches, or mod files.
+- Reuse, extract, or incorporate NA2.28 code, patches, or original assets in
+  other projects or mods.
+- Scrape, harvest, or use NA2.28 files, data, or content to train, fine-tune,
+  or evaluate AI or machine-learning models, or feed automated AI datasets.
+
+Unofficial fan project:
+NA2.28 is not affiliated with or endorsed by Masashi Kishimoto, Shueisha,
+Bandai Namco, or CyberConnect2. All Naruto characters, names, trademarks, and
+original game materials belong to their respective owners.
+
+Third-party components:
+- PCSX2-NA228 (in pcsx2/) is a fork of PCSX2 licensed under the GNU General
+  Public License v3.0, and includes libjuice under the Mozilla Public License 2.0.
+  See pcsx2/SOURCE.txt and PCSX2's GPL licence for details and source code.
+- Bundled Onest and Pattaya fonts are licensed under the SIL Open Font License 1.1.
+
+This software is provided "as is", without warranty of any kind.
